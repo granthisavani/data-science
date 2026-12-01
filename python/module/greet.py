@@ -1,3 +1,3 @@
-module.py
+greet.py
 def greet(name):
     return f"Hello, {name}!"
